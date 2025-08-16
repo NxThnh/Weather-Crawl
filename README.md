@@ -40,3 +40,6 @@ Thay api_key <- "..." trong code bằng key của bạn.
 ⭐ Góp ý
 Nếu bạn thấy ứng dụng hữu ích, hãy để lại một ⭐ trên GitHub.
 Mọi góp ý và đóng góp đều được hoan nghênh!
+
+Hoặc vào link này để xem kết quả.
+https://thanhnxhe186192.shinyapps.io/Lab_Weather_crawl/
